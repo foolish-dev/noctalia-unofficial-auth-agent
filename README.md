@@ -1,7 +1,5 @@
 # bb-auth (fork)
 
-[![Build](https://github.com/foolish-dev/noctalia-unofficial-auth-agent/actions/workflows/nix.yml/badge.svg)](https://github.com/foolish-dev/noctalia-unofficial-auth-agent/actions/workflows/nix.yml)
-
 > [!NOTE]
 > This is a fork of
 > [anthonyhab/noctalia-unofficial-auth-agent](https://github.com/anthonyhab/noctalia-unofficial-auth-agent)
@@ -43,8 +41,8 @@ ctest --test-dir build-dev          # runs bb-auth-tests
 `./build-dev.sh install` builds and installs to `~/.local`, and `./build-dev.sh enable` starts the
 `bb-auth.service` user unit. Run `./build-dev.sh` with no arguments for the full command list.
 
-With Nix, `nix build` builds the flake's default package (`bb-auth`). CI runs the same command
-([nix.yml](.github/workflows/nix.yml)).
+With Nix, `nix build` builds the flake's default package (`bb-auth`). Upstream CI runs the same
+command ([nix.yml](.github/workflows/nix.yml)).
 
 ## Documentation
 
